@@ -54,6 +54,26 @@ section > p {
   }
 }
 
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  a {
+    color: inherit;
+    text-decoration: none;
+    span {
+      display: block;
+      font-size: 2.5rem;
+      text-align: center;
+    }
+    p {
+      text-align: center;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+  }
+}
+
 dialog:popover-open::backdrop {
   background-color: black;
   opacity: 0.25;
