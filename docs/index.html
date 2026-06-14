@@ -21,28 +21,90 @@
       <section>
         <h2>Hobbies</h2>
         <div class="hobbies-container">
-          <div>
+          <button type="button" popovertarget="hobby-dialog-movie">
             <span>🎬</span>
             <p>映画</p>
-          </div>
-          <div>
+          </button>
+          <button type="button" popovertarget="hobby-dialog-coffee">
             <span>☕</span>
             <p>コーヒー</p>
-          </div>
-          <div>
+          </button>
+          <button type="button" popovertarget="hobby-dialog-book">
             <span>📖</span>
             <p>本</p>
-          </div>
-          <div>
+          </button>
+          <button type="button" popovertarget="hobby-dialog-camera">
             <span>📷</span>
             <p>カメラ</p>
-          </div>
-          <div>
+          </button>
+          <button type="button" popovertarget="hobby-dialog-travel">
             <span>🧳</span>
             <p>旅行</p>
-          </div>
+          </button>
         </div>
       </section>
+      <dialog id="hobby-dialog-movie" popover>
+        <p><strong>映画って良いよね...</strong></p>
+        <ul>
+          <li>クリストファー・ノーラン監督作品</li>
+          <li>ソウシリーズ</li>
+        </ul>
+        <button
+          type="button"
+          popovertarget="hobby-dialog-movie"
+          popovertargetaction="hide"
+        >
+          ❌閉じる
+        </button>
+      </dialog>
+      <dialog id="hobby-dialog-coffee" popover>
+        <p><strong>コーヒーって良いよね...</strong></p>
+        <p>自分はそのお店のブレンドコーヒーを飲んで、実力を見るよ。</p>
+        <button
+          type="button"
+          popovertarget="hobby-dialog-coffee"
+          popovertargetaction="hide"
+        >
+          ❌閉じる
+        </button>
+      </dialog>
+      <dialog id="hobby-dialog-book" popover>
+        <p><strong>本って良いよね...</strong></p>
+        <p>Kindle Whitepaper で旅先で読むの最高</p>
+        <button
+          type="button"
+          popovertarget="hobby-dialog-book"
+          popovertargetaction="hide"
+        >
+          ❌閉じる
+        </button>
+      </dialog>
+      <dialog id="hobby-dialog-camera" popover>
+        <p><strong>カメラって良いよね...</strong></p>
+        <p>Fujifilm XT-5 をよく持ち歩いているよ</p>
+        <button
+          type="button"
+          popovertarget="hobby-dialog-camera"
+          popovertargetaction="hide"
+        >
+          ❌閉じる
+        </button>
+      </dialog>
+      <dialog id="hobby-dialog-travel" popover>
+        <p><strong>旅行って良いよね...</strong></p>
+        <p>最近行った旅行先</p>
+        <ul>
+          <li>マレーシア</li>
+          <li>台湾</li>
+        </ul>
+        <button
+          type="button"
+          popovertarget="hobby-dialog-travel"
+          popovertargetaction="hide"
+        >
+          ❌閉じる
+        </button>
+      </dialog>
       <section>
         <h2>Contact</h2>
         <ul>
