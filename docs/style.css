@@ -74,6 +74,10 @@ section > p {
   }
 }
 
+dialog {
+  width: min(450px, 100vw);
+}
+
 dialog:popover-open::backdrop {
   background-color: black;
   opacity: 0.25;
