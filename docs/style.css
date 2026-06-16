@@ -75,7 +75,8 @@ section > p {
 }
 
 dialog {
-  width: min(450px, 100vw);
+  width: min(450px, calc(100vw - 32px));
+  padding: 10px 8px;
 }
 
 dialog:popover-open::backdrop {
