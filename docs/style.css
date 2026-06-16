@@ -49,9 +49,13 @@ svg.icon {
   cursor: pointer;
 }
 
-#spin-toggle:checked ~ .title label svg rect.face {
+svg.icon rect.face {
   transform-origin: 18px 18px;
-  animation: spin-face 6s linear infinite;
+  animation: spin-face 6s linear infinite paused;
+}
+
+#spin-toggle:checked ~ .title label svg rect.face {
+  animation-play-state: running;
 }
 
 @keyframes spin-face {
