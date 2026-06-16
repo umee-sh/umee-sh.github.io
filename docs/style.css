@@ -42,19 +42,21 @@ svg.icon {
   overflow: hidden;
   width: 64px;
   height: 64px;
-}
 
-rect.face {
-  transform-origin: 18px 18px; /* SVG の中心 */
-  animation: spin-face 6s linear infinite;
+  :hover {
+    rect.face {
+      transform-origin: 18px 18px; /* SVG の中心 */
+      animation: spin-face 6s linear infinite;
+    }
+  }
 }
 
 @keyframes spin-face {
   from {
-    transform: translate(4.5px, -1px) rotate(9deg);
+    transform: translate(7.77px, -0.06px) rotate(59deg) scale(1.2);
   }
   to {
-    transform: translate(4.5px, -1px) rotate(-351deg);
+    transform: translate(7.77px, -0.06px) rotate(-301deg) scale(1.2);
   }
 }
 
