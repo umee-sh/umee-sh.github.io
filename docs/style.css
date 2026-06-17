@@ -113,6 +113,9 @@ svg.icon rect.face {
 dialog {
   width: min(450px, calc(100vw - 32px));
   padding: 10px 8px;
+  border-radius: 12px;
+  border: 2px solid;
+  box-shadow: 1px 3px;
 }
 
 dialog:popover-open::backdrop {
@@ -124,4 +127,5 @@ footer {
   margin: 0 auto;
   padding: 0 10px;
   border: 2px dashed;
+  border-radius: 12px;
 }
